@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="384" viewBox="0 0 720 384" role="img" aria-label="Animated terminal: whoami, cat focus.txt, cargo run --release">
+<title>satyam@dev — terminal</title>
+<style>
+  text { font-family: 'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace; font-size: 15px; white-space: pre; }
+  .cursor { animation: blink 1s step-end infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+<defs>
+  <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#21262d"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+  <clipPath id="l0"><rect x="24" y="50" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.0035;0.0501;0.0553;0.0605;0.0657;0.0709;0.0761" values="0;126;135;144;153;162;171;180"/></rect></clipPath>
+  <clipPath id="l1"><rect x="24" y="76" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.1003" values="0;481"/></rect></clipPath>
+  <clipPath id="l2"><rect x="24" y="102" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.1037;0.185;0.1902;0.1954;0.2006;0.2057;0.2109;0.2161;0.2213;0.2265;0.2317;0.2369;0.242;0.2472" values="0;126;135;144;153;162;171;180;189;198;207;216;225;234;243"/></rect></clipPath>
+  <clipPath id="l3"><rect x="24" y="128" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.2714" values="0;481"/></rect></clipPath>
+  <clipPath id="l4"><rect x="24" y="154" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.2839" values="0;499"/></rect></clipPath>
+  <clipPath id="l5"><rect x="24" y="180" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.2963" values="0;373"/></rect></clipPath>
+  <clipPath id="l6"><rect x="24" y="206" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.2998;0.388;0.3932;0.3983;0.4035;0.4087;0.4139;0.4191;0.4243;0.4295;0.4346;0.4398;0.445;0.4502;0.4554;0.4606;0.4658;0.471;0.4761;0.4813" values="0;126;135;144;153;162;171;180;189;198;207;216;225;234;243;252;261;270;279;288;297"/></rect></clipPath>
+  <clipPath id="l7"><rect x="24" y="232" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.5124" values="0;364"/></rect></clipPath>
+  <clipPath id="l8"><rect x="24" y="258" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.5885" values="0;553"/></rect></clipPath>
+  <clipPath id="l9"><rect x="24" y="284" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.6093" values="0;355"/></rect></clipPath>
+  <clipPath id="l10"><rect x="24" y="310" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.6508" values="0;247"/></rect></clipPath>
+  <clipPath id="l11"><rect x="24" y="336" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.6542" values="0;126"/></rect></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="719" height="383" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 12.5 a12 12 0 0 1 12 -12 h695 a12 12 0 0 1 12 12 v26 h-719 z" fill="url(#bar)" stroke="#30363d"/>
+<circle cx="22" cy="19.0" r="6.5" fill="#ff5f56"/>
+<circle cx="44" cy="19.0" r="6.5" fill="#ffbd2e"/>
+<circle cx="66" cy="19.0" r="6.5" fill="#27c93f"/>
+<text x="360.0" y="24.0" text-anchor="middle" fill="#8b949e" style="font-size:13px">satyam@dev: ~ — zsh</text>
+<g clip-path="url(#l0)">
+  <text x="26.0" y="68" fill="#3fb950" font-weight="700" textLength="90.0" lengthAdjust="spacingAndGlyphs">satyam@dev</text>
+  <text x="116.0" y="68" fill="#e6edf3" textLength="9.0" lengthAdjust="spacingAndGlyphs">:</text>
+  <text x="125.0" y="68" fill="#58a6ff" font-weight="700" textLength="9.0" lengthAdjust="spacingAndGlyphs">~</text>
+  <text x="134.0" y="68" fill="#e6edf3" textLength="9.0" lengthAdjust="spacingAndGlyphs">$</text>
+  <text x="152.0" y="68" fill="#e6edf3" textLength="54.0" lengthAdjust="spacingAndGlyphs">whoami</text>
+</g>
+<g clip-path="url(#l1)">
+  <text x="26.0" y="94" fill="#e6edf3" font-weight="700" textLength="117.0" lengthAdjust="spacingAndGlyphs">Satyam Kaurav</text>
+  <text x="152.0" y="94" fill="#8b949e" textLength="351.0" lengthAdjust="spacingAndGlyphs">— Software Engineer · Backend · Systems</text>
+</g>
+<g clip-path="url(#l2)">
+  <text x="26.0" y="120" fill="#3fb950" font-weight="700" textLength="90.0" lengthAdjust="spacingAndGlyphs">satyam@dev</text>
+  <text x="116.0" y="120" fill="#e6edf3" textLength="9.0" lengthAdjust="spacingAndGlyphs">:</text>
+  <text x="125.0" y="120" fill="#58a6ff" font-weight="700" textLength="9.0" lengthAdjust="spacingAndGlyphs">~</text>
+  <text x="134.0" y="120" fill="#e6edf3" textLength="9.0" lengthAdjust="spacingAndGlyphs">$</text>
+  <text x="152.0" y="120" fill="#e6edf3" textLength="117.0" lengthAdjust="spacingAndGlyphs">cat focus.txt</text>
+</g>
+<g clip-path="url(#l3)">
+  <text x="26.0" y="146" fill="#d2a8ff" font-weight="700" textLength="27.0" lengthAdjust="spacingAndGlyphs">now</text>
+  <text x="107.0" y="146" fill="#f0883e" textLength="9.0" lengthAdjust="spacingAndGlyphs">→</text>
+  <text x="125.0" y="146" fill="#8b949e" textLength="378.0" lengthAdjust="spacingAndGlyphs">building full-stack apps on the MERN stack</text>
+</g>
+<g clip-path="url(#l4)">
+  <text x="26.0" y="172" fill="#d2a8ff" font-weight="700" textLength="72.0" lengthAdjust="spacingAndGlyphs">learning</text>
+  <text x="107.0" y="172" fill="#f0883e" textLength="9.0" lengthAdjust="spacingAndGlyphs">→</text>
+  <text x="125.0" y="172" fill="#8b949e" textLength="396.0" lengthAdjust="spacingAndGlyphs">Rust · Linux internals · distributed systems</text>
+</g>
+<g clip-path="url(#l5)">
+  <text x="26.0" y="198" fill="#d2a8ff" font-weight="700" textLength="72.0" lengthAdjust="spacingAndGlyphs">enjoying</text>
+  <text x="107.0" y="198" fill="#f0883e" textLength="9.0" lengthAdjust="spacingAndGlyphs">→</text>
+  <text x="125.0" y="198" fill="#8b949e" textLength="270.0" lengthAdjust="spacingAndGlyphs">how things work under the hood</text>
+</g>
+<g clip-path="url(#l6)">
+  <text x="26.0" y="224" fill="#3fb950" font-weight="700" textLength="90.0" lengthAdjust="spacingAndGlyphs">satyam@dev</text>
+  <text x="116.0" y="224" fill="#e6edf3" textLength="9.0" lengthAdjust="spacingAndGlyphs">:</text>
+  <text x="125.0" y="224" fill="#58a6ff" font-weight="700" textLength="9.0" lengthAdjust="spacingAndGlyphs">~</text>
+  <text x="134.0" y="224" fill="#e6edf3" textLength="9.0" lengthAdjust="spacingAndGlyphs">$</text>
+  <text x="152.0" y="224" fill="#e6edf3" textLength="171.0" lengthAdjust="spacingAndGlyphs">cargo run --release</text>
+</g>
+<g clip-path="url(#l7)">
+  <text x="53.0" y="250" fill="#3fb950" font-weight="700" textLength="81.0" lengthAdjust="spacingAndGlyphs">Compiling</text>
+  <text x="143.0" y="250" fill="#e6edf3" textLength="243.0" lengthAdjust="spacingAndGlyphs">curiosity v0.1.0 (~/satyam)</text>
+</g>
+<g clip-path="url(#l8)">
+  <text x="62.0" y="276" fill="#3fb950" font-weight="700" textLength="72.0" lengthAdjust="spacingAndGlyphs">Finished</text>
+  <text x="143.0" y="276" fill="#e6edf3" textLength="432.0" lengthAdjust="spacingAndGlyphs">`release` profile [optimized] target(s) in 0.42s</text>
+</g>
+<g clip-path="url(#l9)">
+  <text x="71.0" y="302" fill="#3fb950" font-weight="700" textLength="63.0" lengthAdjust="spacingAndGlyphs">Running</text>
+  <text x="143.0" y="302" fill="#e6edf3" textLength="234.0" lengthAdjust="spacingAndGlyphs">`target/release/curiosity`</text>
+</g>
+<g clip-path="url(#l10)">
+  <text x="26.0" y="328" fill="#f74c00" font-weight="700" textLength="243.0" lengthAdjust="spacingAndGlyphs">Build. Understand. Improve.</text>
+</g>
+<g clip-path="url(#l11)">
+  <text x="26.0" y="354" fill="#3fb950" font-weight="700" textLength="90.0" lengthAdjust="spacingAndGlyphs">satyam@dev</text>
+  <text x="116.0" y="354" fill="#e6edf3" textLength="9.0" lengthAdjust="spacingAndGlyphs">:</text>
+  <text x="125.0" y="354" fill="#58a6ff" font-weight="700" textLength="9.0" lengthAdjust="spacingAndGlyphs">~</text>
+  <text x="134.0" y="354" fill="#e6edf3" textLength="9.0" lengthAdjust="spacingAndGlyphs">$</text>
+</g>
+<rect class="cursor" x="152.0" y="54" width="9.0" height="19" fill="#e6edf3" opacity="0.85">
+  <animate attributeName="x" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.0035;0.0501;0.0553;0.0605;0.0657;0.0709;0.0761;0.1003;0.1037;0.185;0.1902;0.1954;0.2006;0.2057;0.2109;0.2161;0.2213;0.2265;0.2317;0.2369;0.242;0.2472;0.2714;0.2839;0.2963;0.2998;0.388;0.3932;0.3983;0.4035;0.4087;0.4139;0.4191;0.4243;0.4295;0.4346;0.4398;0.445;0.4502;0.4554;0.4606;0.4658;0.471;0.4761;0.4813;0.5124;0.5885;0.6093;0.6508;0.6542" values="152;152;161;170;179;188;197;206;26;152;161;170;179;188;197;206;215;224;233;242;251;260;269;26;26;26;152;161;170;179;188;197;206;215;224;233;242;251;260;269;278;287;296;305;314;323;26;26;26;26;152"/>
+  <animate attributeName="y" calcMode="discrete" dur="14.46s" repeatCount="indefinite" keyTimes="0;0.0035;0.0501;0.0553;0.0605;0.0657;0.0709;0.0761;0.1003;0.1037;0.185;0.1902;0.1954;0.2006;0.2057;0.2109;0.2161;0.2213;0.2265;0.2317;0.2369;0.242;0.2472;0.2714;0.2839;0.2963;0.2998;0.388;0.3932;0.3983;0.4035;0.4087;0.4139;0.4191;0.4243;0.4295;0.4346;0.4398;0.445;0.4502;0.4554;0.4606;0.4658;0.471;0.4761;0.4813;0.5124;0.5885;0.6093;0.6508;0.6542" values="54;54;54;54;54;54;54;54;106;106;106;106;106;106;106;106;106;106;106;106;106;106;106;158;184;210;210;210;210;210;210;210;210;210;210;210;210;210;210;210;210;210;210;210;210;210;262;288;314;340;340"/>
+</rect>
+</svg>
